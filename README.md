@@ -17,7 +17,7 @@ Final-year Computer Science student with a strong foundation in Programming, Web
 - 💻 Frontend Dev Intern @ SentinelGuardAI — built responsive sites with Astro, JS, Tailwind, GSAP
 - 🧑‍💼 Events Head, IoThinC | Technical Core Committee, IEEE TEMS
 - 📜 Certified: GenAI using IBM watsonx (IBM Career Education Program), Complete Full-Stack Web Development Bootcamp
-- 📫 Reach me at **[your-email]**
+- 📫 Reach me at **varshinisabapathy2020@gmail.com**
 
 ---
 
